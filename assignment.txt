@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+ <img src="WhatsApp Image 2025-09-16 at 7.28.01 AM.jpeg " width="150"/>
+ <h1>Syed Muhammad</h1>
+ <h3>Nazimabad | Karachi</h3>
+ <h3>Cell:03412632219</h3>
+ <h3>Email:sytheee9@gmail.com</h3>
+ <h1>Career Objective:</h1>
+ <h4><i>"To excel in the corporate world as a competent professional, with highly accuired
+    managerial and entrepreneurial capabilities in an esteemed organization presenting work
+    life challenges and providing growth opportunities"
+ </i></h4>
+ <hr>
+ <h1>Education</h1>
+ <h2>SSCA</h2>
+ <h4><i>Currently studying there in class <strong>9</strong></i> 
+    <h2>Bahria Foundation College </h2>
+    <h4><i>Studying there since kinder garden and have completed 8 Olevels there</i></h4>
+<hr>
+ <h1>Computer Skills</h1>
+ <h4><i>Windows, Excel, And basically intermediate computer</i></h4>
+ <hr>
+ <h1>Personal Information</h1>
+ <h4><i>Place of birth:Karachi</i></h4>
+ <hr>
+ <h1>Experience</h1>
+ <h4><i>Have no experience but looking for internship in IT field </i></h4>
+ <hr>
+ <h1>Indivisual Strength </h1>
+ <h4><i>Strong Communication skills with Communication management and in crisis and ability to perform well under challenging Circumstances</i></h4>
+
+</html>
